@@ -1,2 +1,3 @@
 # cadastrofacil
-CRUD BÁSICO: html, bootstrap, php
+CRUDA BÁSICO UTILIZANDO BOOTSTRAP, PHP & MYSQL.
+
